@@ -1,0 +1,16 @@
+[
+  {
+    "firstName": "ADitya",
+    "lastName": "Tomar",
+    "email": "aditya@test.com",
+    "gender": "Male",
+    "mobile": "9899247397"
+  },
+  {
+    "firstName": "Aditya",
+    "lastName": "Tomar",
+    "email": "Aditya@test.com",
+    "gender": "Male",
+    "mobile": "9899247397"
+  }
+]
